@@ -3,9 +3,13 @@ using static UnityEngine.Mesh;
 
 public class MapDisplay : MonoBehaviour
 {
+    // Texture
     public Renderer textureRender;
+
+    // Mesh
     public MeshFilter meshFilter;
     public MeshRenderer meshRenderer;
+    public MeshCollider meshCollider; 
 
     public void DrawTexture(Texture2D texture)
     {
@@ -15,7 +19,9 @@ public class MapDisplay : MonoBehaviour
 
     public void DrawMesh(MeshData meshData, Texture2D texture)
     {
-        meshFilter.sharedMesh = meshData.CreateMesh();
+        Mesh mesh = meshData.CreateMesh();
+        meshFilter.sharedMesh = mesh;
+        meshCollider.sharedMesh = mesh;
         meshRenderer.sharedMaterial.mainTexture = texture;
     }
 }

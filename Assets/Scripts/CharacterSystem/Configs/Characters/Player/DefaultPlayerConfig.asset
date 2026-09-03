@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: DefaultPlayerConfig
   m_EditorClassIdentifier: Assembly-CSharp::PlayerConfig
   <BaseHealth>k__BackingField: 100
+  <BaseHealRate>k__BackingField: 1
   <BaseWalkSpeed>k__BackingField: 2
   <BaseRunSpeed>k__BackingField: 5
   <BaseJumpHeight>k__BackingField: 2

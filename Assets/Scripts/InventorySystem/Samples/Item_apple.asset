@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c69e520b194ea6f43a6077c0fd12d6d2, type: 3}
+  m_Name: Item_apple
+  m_EditorClassIdentifier: Assembly-CSharp::ItemDefinition
+  <Id>k__BackingField: apple
+  <DisplayName>k__BackingField: Tao
+  <Description>k__BackingField: An de hoi mau (sau nay).
+  <Icon>k__BackingField: {fileID: 2577706109076475882, guid: 52eb64fc8168e3343b958615412fae74, type: 2}
+  <MaxStackSize>k__BackingField: 16
+  <Type>k__BackingField: 5
+  <WorldPrefab>k__BackingField: {fileID: 0}

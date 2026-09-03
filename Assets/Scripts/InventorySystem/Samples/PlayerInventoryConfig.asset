@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6ada347e8c3178d478d08f8127577837, type: 3}
+  m_Name: PlayerInventoryConfig
+  m_EditorClassIdentifier: Assembly-CSharp::InventoryConfig
+  <HotbarSize>k__BackingField: 9
+  <MainRows>k__BackingField: 3
+  <Columns>k__BackingField: 9
+  <StartingItems>k__BackingField:
+  - Item: {fileID: 11400000, guid: dee7a5b2344b4ed4e9137f1c38e98d27, type: 2}
+    Count: 100
+  - Item: {fileID: 11400000, guid: 37a79a5ffc433dc498929cd220a430b7, type: 2}
+    Count: 64
+  - Item: {fileID: 11400000, guid: cb03e918901b41044bc131e6e88ec786, type: 2}
+    Count: 5
+  - Item: {fileID: 11400000, guid: 4743c10a1ac4a924486ee06b84f1ce11, type: 2}
+    Count: 1
